@@ -1,13 +1,18 @@
 * {
     padding: 0;
     margin: 0;
-    background-color: #faf8f3;
+    background-color: var(--backgound-color-main);
+}
+
+:root {
+    --backgound-color-main: #faf8f3;
+    --color-rose-main: #c8647b;
 }
 
 .conteinerHeader {
     display: flex;
     justify-content: space-between;
-    padding: 1rem;
+    padding: 1.5rem;
 }
 
 .conteinerNav {
@@ -18,5 +23,14 @@
 
 .navHeader{
     text-decoration: none;
-    padding: 1rem;
+    padding: 1.5rem;
+}
+
+#titleHeader {
+    font-size: x-large;
+}
+
+#subTitleHeader {
+    font-size: small;
+    font-weight: normal;
 }
